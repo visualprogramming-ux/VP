@@ -1,0 +1,21 @@
+## .NET / Visual Studio
+[Bb]in/
+[Oo]bj/
+.vs/
+*.user
+*.suo
+*.userosscache
+
+## Build outputs
+[Dd]ebug/
+[Rr]elease/
+[Bb]uild/
+[Ll]ogs/
+
+## NuGet
+*.nupkg
+**/packages/
+
+## Local archives (keep repo lean)
+*.rar
+*.zip
